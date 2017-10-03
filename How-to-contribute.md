@@ -1,3 +1,5 @@
+On this page, we will take you through the necessary steps to make your first contribution to the umidocs project.
+
 ## How to make your first contribution (commit)
 
 The first step towards creating your first contribution is to look at the [issues](https://github.com/MITSustainableDesignLab/umidocs/issues) page. This page lists the current tasks, enhancements, and bugs for the project. They’re kind of like email—except they can be shared and discussed with the rest of your team. Most software projects have a bug tracker of some kind. GitHub’s tracker is called Issues, and has its own section in every repository.
