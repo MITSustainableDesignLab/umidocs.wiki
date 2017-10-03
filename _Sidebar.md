@@ -1,0 +1,6 @@
+[Select or create an issue](#1-select-or-create-an-issue)
+[Fork the project](#2-fork-the-project)
+[create a branch](#3-create-branch)
+[Modify the code](#4-Modify-the-code)
+[create a *pull request*](#5-create-a-pull-request)
+[pass the test](#6-wait-for-the-owners-to-accept-your-changes)
