@@ -1,5 +1,3 @@
-# umi Documentation: How to Contribute
-
 This wiki explains how to contribute to the umi documentation using GitHub as a collaborative framework. If you are not familiar with GitHub yet, take time to read this introduction to [GitHub](https://guides.github.com/introduction/flow/). If you are, then move to the next step!
 
 ## How the public website works
