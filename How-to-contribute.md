@@ -37,7 +37,7 @@ To test the workflow, it is recommended to work with *Github for Desktop* or any
 #### Clone your fork
 You’ve successfully forked the umidocs repository, but so far, it only exists on GitHub. To be able to work on the project, you will need to clone it to your computer.
 
-If you’re using GitHub for Desktop application, this process is a breeze. On your fork of umidocs, navigate over to the bottom of the right hand side bar and click Clone in Desktop. Once we click this, it’ll ask us if we want to launch our desktop application to clone the repository, and where we want to save it. Pick a location on your computer that you feel comfortable with creating files and folders.
+If you’re using [GitHub for Desktop](https://desktop.github.com) application, this process is a breeze. On your personal fork website of umidocs, located at `https://www.github.com/<your_username>/umidocs` navigate over to the bottom of the right hand side bar and click Clone in Desktop. Once we click this, it’ll ask us if we want to launch our desktop application to clone the repository, and where we want to save it. Pick a location on your computer that you feel comfortable with creating files and folders. Once you have a clone of your project, you'll want to make a branch before you make any changes to the code.
 
 ### 3. Create branch
 *section inspired by <https://guides.github.com/introduction/flow/>*
