@@ -1,4 +1,4 @@
-[[[[](assets/_Sidebar-7a1380b7.png)|alt="umi Logo"|height=210px|width=210px]]](http://urbanmodeling.net)
+[[[https://github.com/MITSustainableDesignLab/umidocs/wiki/assets/_Sidebar-7a1380b7.png|alt="umi Logo"|height=110px|width=110px]]](http://urbanmodeling.net)
 
 umidocs
 =======
