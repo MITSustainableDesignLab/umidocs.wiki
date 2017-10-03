@@ -54,11 +54,9 @@ Go ahead and make a few changes to the project using your favorite text editor, 
 For this online documentation, we are using the power of Markdown to help us create beautiful documents without having extensive coding capabilities. Head over to [Mastering Markdown](https://guides.github.com/features/mastering-markdown/) to learn a little bit about this styling framework and make sure to download and keep this [cheatsheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf) within reach:
 [![](assets/Getting-Started-c9a210d6.png)](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
 
-<<<<<<< HEAD
 > For more detail on how to write specific sections of the documentation, head over to the [Contribution Guidelines](Contribution-guidelines.md).
 =======
 > For more detail on how to write specific sections of the documentation, head over to the [Contribution Guidelines](/How-to-contribute.md).
->>>>>>> origin/master
 
 When you’re ready to submit your changes, type up a commit summary in GitHub for Desktop, and click Commit. If you are working from the online editor, the process is very similar.
 ![](assets/Getting-Started-395fe484.png)
