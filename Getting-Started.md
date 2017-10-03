@@ -1,13 +1,3 @@
-# umi Documentation: How to Contribute
-
-This wiki explains how to contribute to the umi documentation using GitHub as a collaborative framework. If you are not familiar with GitHub yet, take time to read this introduction to [GitHub](https://guides.github.com/introduction/flow/). If you are, then move to the next step!
-
-## How the public website works
-
-The mechanics of the documentation website is quite simple. First, the GitHub repository, where you are right now, hosts the "code" or the different parts making-up the _umi_ online documentation. Second, the actual public website is hosted elsewhere at [umidocs.readthedocs.io](http://umidocs.readthedocs.io). The folks at Readthedocs.org build the documentation and host it for us. This way, we are always sure there is a working version of the documentation available for users. Whenever this GitHub repository is updated (e.g. when someone contributes to a section), the `umidocs.readthedocs.io` website builds the newest version and updates the website within minutes. In other words, if you want to modify the public website, you must first change this repository. The following section will explain how to contribute to the repository.
-
-![Workflow](assets/Getting-Started-c1ffb270.png)
-
 ## How to make your first contribution (commit)
 
 The first step towards creating your first contribution is to look at the [issues](https://github.com/MITSustainableDesignLab/umidocs/issues) page. This page lists the current tasks, enhancements, and bugs for the project. They’re kind of like email—except they can be shared and discussed with the rest of your team. Most software projects have a bug tracker of some kind. GitHub’s tracker is called Issues, and has its own section in every repository.
