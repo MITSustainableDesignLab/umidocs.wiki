@@ -15,7 +15,11 @@ The first step towards creating your first contribution is to look at the [issue
 There you can decide to start working on an issue. Maybe an issue was assigned to you? Then you can work your magic and start contributing to the documentation.
 
 The workflow works a little bit like this:
+<<<<<<< HEAD
 1. [Select or create an issue](#1-select-or-create-an-issue) you want to work on and then take note of the issue's name and number (e.g. issue\#2)
+=======
+1. [Select or create an issue](#1.-select-or-create-an-issue) you want to work on and then take note of the issue's name and number (e.g. issue\#2)
+>>>>>>> origin/master
 2. Fork the project to your own GitHub page (if it has not been already). **You only have to do this once**.
 3. Create a branch with the issue name. A branch name should always be explicit.
 4. Modify the code.
