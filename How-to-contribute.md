@@ -49,7 +49,7 @@ When you create a branch in your project, you're creating an environment where y
 Before making any changes to the files, create a branch and give it the issue name and number as well as any other information you feel is necessary to easily identify the branch.
 
 ### 4. Modify the code
-Go ahead and make a few changes to the project using your favorite text editor, like [Atom](https://atom.io).
+Go ahead and make a few changes to the project using your favorite text editor, like [Atom](https://atom.io). We really recommend Atom. See [why](https://github.com/MITSustainableDesignLab/umidocs/wiki/Contribution-guidelines#handling-images).
 
 For this online documentation, we are using the power of Markdown to help us create beautiful documents without having extensive coding capabilities. Head over to [Mastering Markdown](https://guides.github.com/features/mastering-markdown/) to learn a little bit about this styling framework and make sure to download and keep this [cheatsheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf) within reach:
 [![](assets/Getting-Started-c9a210d6.png)](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
