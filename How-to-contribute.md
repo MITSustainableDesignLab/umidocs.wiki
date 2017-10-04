@@ -62,7 +62,7 @@ Document your changes on the issue tracker on github.com
 At last, you’re ready to propose changes into the main project!
 
 To do so, inside the GitHub for Desktop app, click on `Pull Request`. Make sure the resquest is issued towards the `develop` branch and not the master branch. Enter a title and description. It’s important to provide as much useful information and a rationale for why you’re making this Pull Request in the first place. The project owner needs to be able to determine whether your change is as useful to everyone as you think it is.
-
+![](assets/How-to-contribute-b291f23d.png)
 When you’re ready typing out your heartfelt argument, click on Send pull request. You’re done!
 
 ### 7. Wait for the owners to accept your changes
