@@ -8,11 +8,12 @@ Here, you can decide to start working on an issue. Maybe an issue was assigned t
 
 To do so, the workflow works a little bit like this:
 1. [Select or create an issue](#1-select-or-create-an-issue) you want to work on and then take note of the issue's name and number (e.g. issue\#2).
-2. [Fork the project](#2-fork-the-project) to your own GitHub page (if it has not been already). **You only have to do this once**.
-3. Head over to your personal repo and [create a branch](#3-create-branch) with the issue name. A branch name should always be explicit.
+2. [Clone the project](#2-clone-the-project) on your computer. **You only have to do this once**.
+3. [Make a new branch](#3-create-branch) starting from the `develop` branch. Call this branch something like `issue17_someInfo`, that is, use the issue number and a brief description of the revised feature.
 4. [Modify the code](#4-Modify-the-code).
-5. Once you are satisfied with your code, [create a *pull request*](#5-create-a-pull-request) which will have the owners of the project review your code.
-6. If your changes [pass the test](#6-wait-for-the-owners-to-accept-your-changes), your branch will be merged to the master branch, and updates to the public website will be reflected.
+5. Document your changes on the issue tracker and implement them on the branch.
+6. Once you are satisfied with your code, [create a *pull request*](#5-create-a-pull-request) to the `develop` branch, which will have the owners of the project review your code.
+7. If your changes [pass the test](#6-wait-for-the-owners-to-accept-your-changes), your branch will be merged to the master branch, and updates to the public website will be reflected.
 
 ### 1. Select or create an issue
 *section inspired by <https://guides.github.com/features/issues/>*
@@ -25,28 +26,21 @@ Here, just a little bit of info about issues. GitHub’s issue tracking is speci
 * One assignee is responsible for working on the issue at any given time.
 * Comments allow anyone with access to the repository to provide feedback.
 
-### 2. Fork the project
-"Before the fork"
-![](assets/Getting-Started-03d96c74.png)
-"After the fork"
-![](assets/Getting-Started-8ba8501d.png)
-This will clone the project to your own repository and allow you to modify the code/documentation without affecting the original (master) branch. Creating a “fork” is producing a personal copy of someone else’s project. Forks act as a sort of bridge between the original repository and your personal copy.
+### 2. Clone the project
+![](assets/How-to-contribute-ecac4ff9.png)
+If you’re using [GitHub for Desktop](https://desktop.github.com) application, this process is a breeze. On the project website of umidocs, located at [github.com/MITSustainableDesignLab/umidocs](https://github.com/MITSustainableDesignLab/umidocs), navigate over to the bottom of the right hand side bar and click Clone in Desktop. Once we click this, it’ll ask us if we want to launch our desktop application to clone the repository, and where we want to save it. Pick a location on your computer that you feel comfortable with creating files and folders. Once you have a clone of your project, you'll want to [make a new branch](#3-create-branch) before you make any changes to the code.
 
-To test the workflow, it is recommended to work with *Github for Desktop* or any other git-enabled handler such as [GitKraken](https://www.gitkraken.com) (free for students). To download the desktop application, head over to <https://desktop.github.com> (free for everyone).
-
-#### Clone your fork
-You’ve successfully forked the umidocs repository, but so far, it only exists on GitHub. To be able to work on the project, you will need to clone it to your computer.
-
-If you’re using [GitHub for Desktop](https://desktop.github.com) application, this process is a breeze. On your personal fork website of umidocs, located at `https://www.github.com/<your_username>/umidocs` navigate over to the bottom of the right hand side bar and click Clone in Desktop. Once we click this, it’ll ask us if we want to launch our desktop application to clone the repository, and where we want to save it. Pick a location on your computer that you feel comfortable with creating files and folders. Once you have a clone of your project, you'll want to make a branch before you make any changes to the code.
+It is recommended to work with *Github for Desktop* or any other git-enabled handler such as [GitKraken](https://www.gitkraken.com) (free for students). To download the desktop application, head over to <https://desktop.github.com> (free for everyone).
 
 ### 3. Create branch
 *section inspired by <https://guides.github.com/introduction/flow/>*
 
 When you're working on a project, you're going to have a bunch of different features or ideas in progress at any given time – some of which are ready to go, and others which are not. Branching exists to help you manage this workflow.
 
-When you create a branch in your project, you're creating an environment where you can try out new ideas. Changes you make on a branch don't affect the master branch, so you're free to experiment and commit changes, safe in the knowledge that your branch won't be merged until it's ready to be reviewed by someone you're collaborating with.
+When you create a branch in your project, you're creating an environment where you can try out new ideas. Changes you make on a branch don't affect the develop branch, so you're free to experiment and commit changes, safe in the knowledge that your branch won't be merged until it's ready to be reviewed by someone you're collaborating with.
 
-Before making any changes to the files, create a branch and give it the issue name and number as well as any other information you feel is necessary to easily identify the branch.
+Before making any changes to the files, create a branch from the `develop` branch and give it the issue name and number as well as any other information you feel is necessary to easily identify the branch.
+![](assets/How-to-contribute-dc288701.png)
 
 ### 4. Modify the code
 Go ahead and make a few changes to the project using your favorite text editor, like [Atom](https://atom.io). We really recommend Atom. See [why](https://github.com/MITSustainableDesignLab/umidocs/wiki/Contribution-guidelines#handling-images).
@@ -56,17 +50,17 @@ For this online documentation, we are using the power of Markdown to help us cre
 
 > For more detail on how to write specific sections of the documentation, head over to the [[Contribution Guidelines]].
 
-When you’re ready to submit your changes, type up a commit summary in GitHub for Desktop, and click Commit. If you are working from the online editor, the process is very similar.
+When you’re ready to submit your changes, type up a commit summary in GitHub for Desktop, and click Commit.
 ![](assets/Getting-Started-395fe484.png)
-This step will commit the changes to your personal master branch but not affect yet the main project. Do submit your changes, [create a *pull request*](#5-create-a-pull-request).
+This step will commit the changes to your local  branch but not affect yet the main project. To submit your changes, [create a *pull request*](#5-create-a-pull-request) to the remote `develop` branch.
 
 ### 5. Create a pull request
-At last, you’re ready to propose changes into the main project! This is the final step in producing a fork of someone else’s project, and arguably the most important.
+![](assets/How-to-contribute-e335b3fe.png)
+At last, you’re ready to propose changes into the main project!
 
-To do so, head on over to the repository on GitHub.com where your project lives. For this project, it would be at `https://www.github.com/<your_username>/umidocs`. You’ll see a banner indicating that you’ve recently pushed a new branch, and that you can submit this branch “upstream,” to the original repository:![](assets/Getting-Started-50b08271.png)
-Clicking on Compare and Pull Request sends you to a discussion page, where you can enter a title and optional description. It’s important to provide as much useful information and a rationale for why you’re making this Pull Request in the first place. The project owner needs to be able to determine whether your change is as useful to everyone as you think it is.
+To do so, inside the GitHub for Desktop app, click on `Pull Request`. Make sure the resquest is issued towards the `develop` branch and not the master branch. Enter a title and description. It’s important to provide as much useful information and a rationale for why you’re making this Pull Request in the first place. The project owner needs to be able to determine whether your change is as useful to everyone as you think it is.
 
 When you’re ready typing out your heartfelt argument, click on Send pull request. You’re done!
-![](assets/Getting-Started-ff77cefd.png)
+
 ### 6. Wait for the owners to accept your changes
 For many projects, don’t be offended if the project owner rejects your Pull Request, or asks for more information on why it’s been made. It may even be that the project owner chooses not to merge your pull request, and that’s totally okay. Your copy will exist in infamy on the Internet. And who knows–maybe someone you’ve never met will find your changes much more valuable than the original project. Share and share alike!
