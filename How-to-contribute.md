@@ -11,7 +11,7 @@ To do so, the workflow works a little bit like this:
 2. [Clone the project](#2-clone-the-project) on your computer. **You only have to do this once**.
 3. [Make a new branch](#3-create-branch) starting from the `develop` branch. Call this branch something like `issue17_someInfo`, that is, use the issue number and a brief description of the revised feature.
 4. [Modify the code](#4-Modify-the-code).
-5. Document your changes on the issue tracker and implement them on the branch.
+5. [Document your changes](#5-document-your-changes) on the issue tracker and implement them on the branch.
 6. Once you are satisfied with your code, [create a *pull request*](#5-create-a-pull-request) to the `develop` branch, which will have the owners of the project review your code.
 7. If your changes [pass the test](#6-wait-for-the-owners-to-accept-your-changes), your branch will be merged to the master branch, and updates to the public website will be reflected.
 
@@ -54,7 +54,10 @@ When you’re ready to submit your changes, type up a commit summary in GitHub f
 ![](assets/Getting-Started-395fe484.png)
 This step will commit the changes to your local  branch but not affect yet the main project. To submit your changes, [create a *pull request*](#5-create-a-pull-request) to the remote `develop` branch.
 
-### 5. Create a pull request
+### 5. Document your changes
+Document your changes on the issue tracker on github.com
+
+### 6. Create a pull request
 ![](assets/How-to-contribute-e335b3fe.png)
 At last, you’re ready to propose changes into the main project!
 
@@ -62,5 +65,5 @@ To do so, inside the GitHub for Desktop app, click on `Pull Request`. Make sure 
 
 When you’re ready typing out your heartfelt argument, click on Send pull request. You’re done!
 
-### 6. Wait for the owners to accept your changes
+### 7. Wait for the owners to accept your changes
 For many projects, don’t be offended if the project owner rejects your Pull Request, or asks for more information on why it’s been made. It may even be that the project owner chooses not to merge your pull request, and that’s totally okay. Your copy will exist in infamy on the Internet. And who knows–maybe someone you’ve never met will find your changes much more valuable than the original project. Share and share alike!
