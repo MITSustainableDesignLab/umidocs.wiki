@@ -15,7 +15,6 @@ section in every repository. |image0| Here, you can decide to start
 working on an issue. Maybe an issue was assigned to you? You can now
 work your magic and start contributing to the documentation.
 
-<<<<<<< HEAD
 To do so, the workflow works a little bit like this:
   #. `Select or create an issue <#1-select-or-create-an-issue>`__ you want to work on and then take note of the issue's name and number (e.g. issue#2).
   #. `Clone the project <#2-clone-the-project>`__ on your computer. **You only have to do this once**.
@@ -24,25 +23,6 @@ To do so, the workflow works a little bit like this:
   #. `Document your changes <#5-document-your-changes>`__ on the issue tracker and implement them on the branch.
   #. Once you are satisfied with your code, `create a *pull request* <#5-create-a-pull-request>`__ to the ``develop`` branch, which will have the owners of the project review your code.
   #. If your changes `pass the test <#6-wait-for-the-owners-to-accept-your-changes>`__, your branch will be merged to the master branch, and updates to the public website will be reflected.
-=======
-To do so, the workflow works a little bit like this: 1. `Select or
-create an issue <#1-select-or-create-an-issue>`__ you want to work on
-and then take note of the issue's name and number (e.g. issue#2). 2.
-`Clone the project <#2-clone-the-project>`__ on your computer. **You
-only have to do this once**. 3. `Make a new branch <#3-create-branch>`__
-starting from the ``develop`` branch. Call this branch something like
-``issue17_someInfo``, that is, use the issue number and a brief
-description of the revised feature. 4. `Modify the
-code <#4-Modify-the-code>`__. 5. `Document your
-changes <#5-document-your-changes>`__ on the issue tracker and implement
-them on the branch. 6. Once you are satisfied with your code, `create a
-*pull request* <#5-create-a-pull-request>`__ to the ``develop`` branch,
-which will have the owners of the project review your code. 7. If your
-changes `pass the
-test <#6-wait-for-the-owners-to-accept-your-changes>`__, your branch
-will be merged to the master branch, and updates to the public website
-will be reflected.
->>>>>>> 41d4d1493a1da6de92e8637999e9922499f3b740
 
 1. Select or create an issue
 ----------------------------
@@ -122,8 +102,7 @@ instead. The learning curve is a little bit steeper, but it allows much
 more flexibility. To convince you, head over to this
 `post <http://ericholscher.com/blog/2016/mar/15/dont-use-markdown-for-technical-docs/>`__.
 
-    For more detail on how to write specific sections of the
-    documentation, head over to the [[Contribution Guidelines]].
+.. note::  For more detail on how to write specific sections of the documentation, head over to the [[Contribution Guidelines]].
 
 When you’re ready to submit your changes, type up a commit summary in
 GitHub for Desktop, and click Commit. |image5| This step will commit the
